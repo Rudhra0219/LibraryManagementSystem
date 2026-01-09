@@ -36,3 +36,18 @@ if __name__ == "__main__":
 if __name__ == "__main__":
     student1 = Student("Alice", "101")
     student1.display_info()
+
+    # Login Feature - Update
+
+def login(username, password):
+    # Dummy credentials for testing
+    if username == "admin" and password == "1234":
+        print("Login successful!")
+    else:
+        print("Invalid credentials!")
+
+if __name__ == "__main__":
+    # Test login
+    login("admin", "1234")
+    login("user", "abcd")
+
