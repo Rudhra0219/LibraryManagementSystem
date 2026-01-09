@@ -16,7 +16,23 @@ class Library:
             for book in self.books:
                 print(f"{book['title']} by {book['author']}")
 
+    # Student Registration Module - Update
+
+
 if __name__ == "__main__":
     library = Library()
     library.add_book("The Great Gatsby", "F. Scott Fitzgerald")
     library.display_books()
+
+    class Student:
+       def __init__(self, name, roll_no):
+        self.name = name
+        self.roll_no = roll_no
+
+       def display_info(self):
+        print(f"Student Name: {self.name}, Roll No: {self.roll_no}")
+
+
+if __name__ == "__main__":
+    student1 = Student("Alice", "101")
+    student1.display_info()
