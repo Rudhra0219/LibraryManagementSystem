@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Library Management System - Initial Setup
 
 class Library:
@@ -18,7 +18,7 @@ class Library:
                 print(f"{book['title']} by {book['author']}")
 
     # Student Registration Module - Update
-=======
+
 
 
 if __name__ == "__main__":
@@ -40,7 +40,7 @@ if __name__ == "__main__":
     student1.display_info()
 
     # Login Feature - Update
->>>>>>> feature-branch
+        feature-branch
 
 def login(username, password):
     # Dummy credentials for testing
